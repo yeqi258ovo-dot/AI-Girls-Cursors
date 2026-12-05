@@ -1,0 +1,172 @@
+[
+  {
+    "Source": "Windows_单档备用/64x64/01_normal.ani",
+    "File": "normal.ani",
+    "SHA256": "27C08712FBC95A2609E8F7F833E0E1814C3920F5EEF318DCBE594C633D2E2255"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/01_normal.cur",
+    "File": "normal.cur",
+    "SHA256": "282063469DC884037B6C012B77F6D4FC5DBE17D52DC8C2D014F5BD2C8AF9645A"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/02_link.ani",
+    "File": "link.ani",
+    "SHA256": "7E6FE29DEB139EB122B2F215ACE89E8BF4516EF44F507101BEC57C8081413429"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/02_link.cur",
+    "File": "link.cur",
+    "SHA256": "FB3D83F6A22D14D4811A5BDA0C31575899575A3B1CD298797D1BDD8E8312455F"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/03_busy.ani",
+    "File": "busy.ani",
+    "SHA256": "CAC124789570FDADDDF8CF514F0B8FFAC69222AA068169D717D2509694210941"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/03_busy.cur",
+    "File": "busy.cur",
+    "SHA256": "101365B5D7502C193AFB6F067922A7BD62A6E360539C8B6478F6EBC87403690E"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/04_working.ani",
+    "File": "working.ani",
+    "SHA256": "A2D3107B57CCB35B8D53AE6E4A818A577750F2B700362A2CD8E9B11C7B84A3A8"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/04_working.cur",
+    "File": "working.cur",
+    "SHA256": "8CD8B69A3C2BDBBBFB405D09CB3D07ED2C114DF805FE68CC21A66BCE12B5D271"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/05_help.ani",
+    "File": "help.ani",
+    "SHA256": "BE19CC495C916A537E964C1FF88BBAFA50B1CF084F8F42E56F9B415464217CC3"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/05_help.cur",
+    "File": "help.cur",
+    "SHA256": "65719694C0A334CBB57C1B3B1ED135650E7B58A804709A7A1741B9FDE4A9FD1F"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/06_unavailable.ani",
+    "File": "unavailable.ani",
+    "SHA256": "FF913FA968B1624A27ECFDAF665C928FDF923EB510421B977450CB7134C9685A"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/06_unavailable.cur",
+    "File": "unavailable.cur",
+    "SHA256": "FF6465A172FF2F438CC61F311808C3155261858A613CB2287D088A65760F772F"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/07_text.ani",
+    "File": "text.ani",
+    "SHA256": "566834B4EFB442FB7095BBA74F16F4852325D46DB8011B677392C3D7AB87524B"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/07_text.cur",
+    "File": "text.cur",
+    "SHA256": "6392C69E493D256633615399C96F6BEAF1B9427659E3532142F3A84135DD19CA"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/08_precision.ani",
+    "File": "precision.ani",
+    "SHA256": "D2ABBE5B93EC7E2F375AF695D0E18B004C834E589141214116FFC2CED864F44E"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/08_precision.cur",
+    "File": "precision.cur",
+    "SHA256": "8ED4304AECDF8D61EE6B472B11D7F2BF7CF9C964BC07CD0574FBBC6BCA0ACCF1"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/09_handwriting.ani",
+    "File": "handwriting.ani",
+    "SHA256": "3EBA6A25963060883B93A561DD3B1A0C2C0D1B4706D1CDAE794AF5B3308653CB"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/09_handwriting.cur",
+    "File": "handwriting.cur",
+    "SHA256": "BECF7EF69F44999E27DA521BD91D0186A3CD65A315255D04EFC39BCD20879B78"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/10_move.ani",
+    "File": "move.ani",
+    "SHA256": "9F8E2A9B569B300D7C72538832FD4CBCAEA6D82691FF88B999893A325D3B243C"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/10_move.cur",
+    "File": "move.cur",
+    "SHA256": "07F0D7991A006C306EFCEB687A3FD3B29C8F5EDD669BAAE09FF82CA841154F92"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/11_resize_v.ani",
+    "File": "resize_v.ani",
+    "SHA256": "4A25C09E67E735D61DF4481723BA43AC6E839C25871003DB8330BEA506B4E7CD"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/11_resize_v.cur",
+    "File": "resize_v.cur",
+    "SHA256": "4D78B3818EB9053FA4929EC310412D01FC8F2CB1174262CEA354F7D558FEF262"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/12_resize_h.ani",
+    "File": "resize_h.ani",
+    "SHA256": "95D1DC2633D714CFCE257A2DACDFE5F892F254D990F87C017A574BCEBE184744"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/12_resize_h.cur",
+    "File": "resize_h.cur",
+    "SHA256": "7AEA3666353AB5819FBAA488B3EA6C94668FE865D6B13D369BFC24479C1A5D54"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/13_resize_d1.ani",
+    "File": "resize_d1.ani",
+    "SHA256": "E36FA335BA52242C4B3C957D29D45DAF5DE30A843DEA295D225864055EA4BEEA"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/13_resize_d1.cur",
+    "File": "resize_d1.cur",
+    "SHA256": "73FD0DF0711D2DB3C65B3260017C44F126584B48CAEFCA0104CC65CDF0833B00"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/14_resize_d2.ani",
+    "File": "resize_d2.ani",
+    "SHA256": "534F50C5E143C15D49BA2329A80E70609F87894334CEC035B950AC2EE713D2CE"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/14_resize_d2.cur",
+    "File": "resize_d2.cur",
+    "SHA256": "13730D8E681E209237378BB393D6FE4F84A80C138E6294AB3D1DAD8E7B07A382"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/15_alternate.ani",
+    "File": "alternate.ani",
+    "SHA256": "1978326A979D01E0C1F974AD4EFF9D4883679E174046EDF0080CC20812F3F8E7"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/15_alternate.cur",
+    "File": "alternate.cur",
+    "SHA256": "E84C85841D8E82FC95B896E7799656A704F9973E9E0002E0DC25298F306D51E1"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/16_location.ani",
+    "File": "location.ani",
+    "SHA256": "A28EA2210BB1DB20FB9DA28224BF3C4DB12BB56B6B88875E58FDB00390E4AE89"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/16_location.cur",
+    "File": "location.cur",
+    "SHA256": "D2421CA38B43FE7C067652301026DFE777146B344F13B1A41952FCC2911E7011"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/17_person.ani",
+    "File": "person.ani",
+    "SHA256": "5CEA8212844A60FE31195F06689BA08BD0D4BDBCD5D2B9EDD2C7E6AE662B26E5"
+  },
+  {
+    "Source": "Windows_单档备用/64x64/17_person.cur",
+    "File": "person.cur",
+    "SHA256": "22F68F1165132FA0CDEC49E721DFBF11EA1203CF9AEF340B51333FCC8677EEC4"
+  }
+]
