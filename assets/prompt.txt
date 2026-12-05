@@ -1,0 +1,7 @@
+Built-in image_gen, transparent background, 2026-12-05.
+Reference inputs in order: CrossPet characters/gpt/idle.webp, claude/idle.webp, deepseek/idle.webp, grok/idle.webp.
+Production sprite atlas for tiny Windows animated cursors. Regular grid 4 columns by 2 rows, total 8 sprites, transparent background, no writing or dividers. Wide 2:1 canvas.
+Columns: white lavender dragon girl GPT; orange long-haired flower accessory book scholar Claude; blue-haired whale maid DeepSeek; blonde gothic small vampire queen Grok.
+Top row eyes open; lower row otherwise identical poses with closed blinking eyes. Whole body in each cell, consistent position and size with transparent margins.
+Super-deformed chibi, roughly two heads tall, canonical colors and accessories simplified to read at about 56x56 pixels. Clean dark outline, limited palette, tidy chunky pixels. No scenery, shadow, pointer glyphs, or UI.
+GPT retains white lavender hair, two horns, small dragon wings and tail, white dress. Claude retains orange flower, cream robe and dark book. DeepSeek retains blue hair, maid cap, blue-white dress, whale tail. Grok retains blonde twin tails, tiny crown and black-burgundy dress; large weapon omitted for small-size readability.
