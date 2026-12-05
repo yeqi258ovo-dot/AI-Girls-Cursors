@@ -1,0 +1,16 @@
+/output/
+/dist/
+/upstream/
+/.venv/
+__pycache__/
+*.py[cod]
+/.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+/AICharacterCursorsSimple/
+original.xml
+pending.xml
+pending-full.xml
+settings.lock

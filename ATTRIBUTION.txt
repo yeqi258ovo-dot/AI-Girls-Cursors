@@ -1,0 +1,30 @@
+AI娘鼠标指针 v0.2.0 · 美术、角色与项目来源
+
+Gemini
+Byumo 绘制像素指针并发布于 Gemini-Pixel-Cursors v1.0.0。
+本合集导入其中 17 种 Windows 系统状态的 64 像素 ANI/CUR，保留原始文件内容。
+原始包 GeminiChan_PixelCursors_AllOS_Release.zip 的 SHA-256 为
+43c780e1bb9073c2e6b3a2a65380bed1b502daf2debaa74d2f1ff97e1f1670af
+本仓库 assets/gemini/upstream-files.json 记录原始文件名、现用文件名及 SHA-256。
+原项目同时启发了本合集的 Windows 方案切换和一键还原功能。
+https://github.com/Byumo/Gemini-Pixel-Cursors/releases/tag/v1.0.0
+
+Byumo 参考 lmy414/ai-chan-sheets 的 Gemini 四角星猫耳形象；原始设定作者为
+ZipZipPipe（胖次狐）。Gemini 美术原许可声明见 LICENSE-Byumo.txt。
+https://github.com/lmy414/ai-chan-sheets
+
+GPT、Claude、DeepSeek、Grok
+四套新指针参考 CrossPet 的桌宠立绘，在本项目中通过图像生成工具重绘为简化的
+透明角色图集，并重新设计指针状态标记、眨眼与忙碌动画。
+https://github.com/lokicorvus/crosspet
+参考文件：characters/gpt/idle.webp、characters/claude/idle.webp、
+characters/deepseek/idle.webp、characters/grok/idle.webp。
+
+GPT 白龙与 Grok 哥特小恶魔参考 ZipZipPipe（胖次狐）的设定。
+DeepSeek 原型「溟月」出自上善无形，深蓝鲸鱼女仆形象参考 ZipZipPipe。
+Claude 橘发、橙花发饰与书本形象沿用 CrossPet 所列的社区设定。
+CrossPet 的原始美术署名与许可声明随附于 LICENSE-CrossPet-Art.md。
+
+四套新增衍生美术采用 CC BY-NC-SA 4.0，保留原作者权利。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+新增程序与构建脚本采用 MIT 许可，见 LICENSE。
